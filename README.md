@@ -92,3 +92,6 @@ All models can be loaded from files manually. [pkg.go.dev](https://pkg.go.dev/gi
 
 - This project has been inspired and used many concepts from [HuggingFace Tokenizers](https://github.com/huggingface/tokenizers).
 
+## Fork license
+
+This license applies only to original contributions owned by malusama in this fork. Upstream code and third-party contributions remain under their existing terms. Previously granted licenses remain in effect. See [MITNC-1.0](LICENSE-MITNC) for those original contributions.
